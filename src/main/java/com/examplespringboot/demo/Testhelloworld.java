@@ -8,6 +8,6 @@ public class Testhelloworld {
 
     @GetMapping("/hello")
     public String hello() {
-        return "Hello World from MONY!!";
+        return " I will to try spring boot";
     }
 }
