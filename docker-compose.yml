@@ -6,11 +6,11 @@ services:
     ports:
       - "8080:8080"
     depends_on:
-      - postgres
+      - postgres:16
     environment:
       - SPRING_DATASOURCE_URL=jdbc:postgresql://postgres:5432/demo_db
       - SPRING_DATASOURCE_USERNAME=postgres
-      - SPRING_DATASOURCE_PASSWORD=password
+      - SPRING_DATASOURCE_PASSWORD=postgres
 
   postgres:
     image: postgres:15
@@ -19,9 +19,10 @@ services:
     environment:
       - POSTGRES_DB=demo_db
       - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=password
+      - POSTGRES_PASSWORD=postgres
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
 volumes:
-  postgres_data:
+
+
